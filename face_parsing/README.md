@@ -115,7 +115,7 @@ The model was trained on aligned, cropped faces and works best on a single, fron
 
 - [face-parsing.PyTorch GitHub](https://github.com/zllrunning/face-parsing.PyTorch)
 - [Griptape Nodes Documentation](https://docs.griptapenodes.com/)
-- [Griptape Discord](https://discord.gg/griptape)
+- [Griptape Discord](https://discord.com/invite/rpWWNmgGv9)
 
 ## License
 
